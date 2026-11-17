@@ -1,13 +1,13 @@
 [build-system]
-requires=["setuptools>=68"]
+requires=["setuptools>=84.0.0"]
 build-backend="setuptools.build_meta"
 [project]
 name="cross-engine-compatibility-harness"
 version="0.1.0"
 requires-python=">=3.11"
-dependencies=["PyYAML>=6,<7"]
+dependencies=["PyYAML>=6.0.3,<7"]
 [project.optional-dependencies]
-test=["pytest>=8,<10"]
+test=["pytest>=9.1.1,<10"]
 [tool.pytest.ini_options]
 addopts="-ra"
 testpaths=["tests"]
